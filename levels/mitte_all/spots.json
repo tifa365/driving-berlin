@@ -1,0 +1,1840 @@
+{
+ "level": "mitte_all",
+ "frame": "level x = east, z = -north (m); heading clockwise from north (rad), forward = (sin h, -cos h)",
+ "note": "built by build_spots.py: easter-egg spots, index.html?spot=<slug> starts the car at `start`",
+ "spots": [
+  {
+   "slug": "fussball-stallschreiberstrasse",
+   "name": "Bolzplatz Stallschreiberstraße",
+   "kind": "football",
+   "ref": "mitte_all.pitch.1",
+   "target": {
+    "x": 517.54,
+    "z": 1782.52,
+    "lat": 52.506481,
+    "lon": 13.404122
+   },
+   "start": {
+    "x": 452.9,
+    "z": 1719.1,
+    "heading": 2.349,
+    "deg": 135,
+    "lat": 52.507051,
+    "lon": 13.40317
+   },
+   "how": "auto",
+   "road": "residential Alte Jakobstraße",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 5.3,
+     "building": 6.0,
+     "clutter": 43.5,
+     "trunk": 5.7,
+     "water": 189.9,
+     "pit": 189.9,
+     "nodrive": 189.9,
+     "rail": 43.2,
+     "border": 336.9
+    },
+    "ride": {
+     "street": -0.85,
+     "over": 0.08,
+     "top": 11.91
+    },
+    "drive": 88,
+    "straight": 91
+   }
+  },
+  {
+   "slug": "fussball-kleine-hamburger",
+   "name": "Bolzplatz an der Kleinen Hamburger Straße",
+   "kind": "football",
+   "ref": "mitte_all.pitch.2",
+   "target": {
+    "x": -46.49,
+    "z": -562.84,
+    "lat": 52.527558,
+    "lon": 13.395815
+   },
+   "start": {
+    "x": -100.2,
+    "z": -610.6,
+    "heading": 2.315,
+    "deg": 133,
+    "lat": 52.527987,
+    "lon": 13.395024
+   },
+   "how": "auto",
+   "road": "residential Kleine Hamburger Straße",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 5.6,
+     "building": 6.3,
+     "clutter": 58.3,
+     "trunk": 29.4,
+     "water": 277.6,
+     "pit": 208.6,
+     "nodrive": 208.6,
+     "rail": 76.5,
+     "border": 1446.5
+    },
+    "ride": {
+     "street": -0.64,
+     "over": 0.0,
+     "top": 0.54
+    },
+    "drive": 70,
+    "straight": 72
+   }
+  },
+  {
+   "slug": "fussball-holzmarktstrasse",
+   "name": "Bolzplatz an der Holzmarktstraße",
+   "kind": "football",
+   "ref": "mitte_all.pitch.3",
+   "target": {
+    "x": 1720.25,
+    "z": 796.44,
+    "lat": 52.51534,
+    "lon": 13.42184
+   },
+   "start": {
+    "x": 1746.5,
+    "z": 849.0,
+    "heading": -0.473,
+    "deg": 333,
+    "lat": 52.514868,
+    "lon": 13.422226
+   },
+   "how": "auto",
+   "road": "residential Holzmarktstraße",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 11.6,
+     "building": 12.1,
+     "clutter": 11.0,
+     "trunk": 6.8,
+     "water": 167.0,
+     "pit": 336.4,
+     "nodrive": 336.4,
+     "rail": 31.0,
+     "border": 456.5
+    },
+    "ride": {
+     "street": -0.51,
+     "over": 0.08,
+     "top": 14.98
+    },
+    "drive": 61,
+    "straight": 59
+   }
+  },
+  {
+   "slug": "fussball-reichstag",
+   "name": "Wiese vor dem Reichstag",
+   "kind": "football",
+   "ref": "mitte_all.pitch.4",
+   "target": {
+    "x": -1649.52,
+    "z": 433.7,
+    "lat": 52.5186,
+    "lon": 13.3722
+   },
+   "start": {
+    "x": -1649.3,
+    "z": 344.4,
+    "heading": -3.141,
+    "deg": 180,
+    "lat": 52.519403,
+    "lon": 13.372203
+   },
+   "how": "auto",
+   "road": "residential Paul-Löbe-Allee",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 65.5,
+     "building": 66.0,
+     "clutter": 11.5,
+     "trunk": 2.0,
+     "water": 286.0,
+     "pit": 226.7,
+     "nodrive": 226.7,
+     "rail": 96.4,
+     "border": 556.6
+    },
+    "ride": {
+     "street": -0.42,
+     "over": 0.0,
+     "top": 0.25
+    },
+    "drive": 86,
+    "straight": 89
+   }
+  },
+  {
+   "slug": "baer-republika",
+   "name": "Republika am Platz der Republik",
+   "kind": "bear",
+   "ref": "mitte_all.bear.01",
+   "target": {
+    "x": -1629.14,
+    "z": 369.17,
+    "lat": 52.51918,
+    "lon": 13.3725
+   },
+   "start": {
+    "x": -1655.3,
+    "z": 344.3,
+    "heading": 2.237,
+    "deg": 128,
+    "lat": 52.519403,
+    "lon": 13.372114
+   },
+   "how": "auto",
+   "road": "residential Paul-Löbe-Allee",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 70.8,
+     "building": 71.2,
+     "clutter": 14.5,
+     "trunk": 3.4,
+     "water": 244.3,
+     "pit": 244.3,
+     "nodrive": 244.3,
+     "rail": 94.6,
+     "border": 549.5
+    },
+    "ride": {
+     "street": -0.45,
+     "over": 0.0,
+     "top": 0.12
+    },
+    "drive": 36,
+    "straight": 36
+   }
+  },
+  {
+   "slug": "baer-paula",
+   "name": "Paula am Pariser Platz",
+   "kind": "bear",
+   "ref": "mitte_all.bear.02",
+   "target": {
+    "x": -1174.41,
+    "z": 689.78,
+    "lat": 52.5163,
+    "lon": 13.3792
+   },
+   "start": {
+    "x": -1149.8,
+    "z": 663.2,
+    "heading": -2.376,
+    "deg": 224,
+    "lat": 52.516539,
+    "lon": 13.379562
+   },
+   "how": "auto",
+   "road": "residential Unter den Linden",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 13.7,
+     "building": 14.3,
+     "clutter": 10.3,
+     "trunk": 8.1,
+     "water": 47.8,
+     "pit": 221.9,
+     "nodrive": 208.6,
+     "rail": 282.4,
+     "border": 1054.7
+    },
+    "ride": {
+     "street": -0.5,
+     "over": 0.0,
+     "top": 0.14
+    },
+    "drive": 35,
+    "straight": 36
+   }
+  },
+  {
+   "slug": "baer-gustav",
+   "name": "Gustav am Gendarmenmarkt",
+   "kind": "bear",
+   "ref": "mitte_all.bear.03",
+   "target": {
+    "x": -237.61,
+    "z": 945.85,
+    "lat": 52.514,
+    "lon": 13.393
+   },
+   "start": {
+    "x": -221.5,
+    "z": 975.6,
+    "heading": -0.613,
+    "deg": 325,
+    "lat": 52.513733,
+    "lon": 13.393237
+   },
+   "how": "auto",
+   "road": "residential Markgrafenstraße",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 9.2,
+     "building": 9.7,
+     "clutter": 13.2,
+     "trunk": 4.0,
+     "water": 313.0,
+     "pit": 313.0,
+     "nodrive": 313.0,
+     "rail": 313.0,
+     "border": 1080.0
+    },
+    "ride": {
+     "street": -0.61,
+     "over": 0.0,
+     "top": 0.28
+    },
+    "drive": 34,
+    "straight": 34
+   }
+  },
+  {
+   "slug": "baer-luise",
+   "name": "Luise im Lustgarten",
+   "kind": "bear",
+   "ref": "mitte_all.bear.04",
+   "target": {
+    "x": 156.13,
+    "z": 383.9,
+    "lat": 52.51905,
+    "lon": 13.3988
+   },
+   "start": {
+    "x": 189.1,
+    "z": 392.7,
+    "heading": -1.342,
+    "deg": 283,
+    "lat": 52.518971,
+    "lon": 13.399286
+   },
+   "how": "auto",
+   "road": "footway",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 34.0,
+     "building": 34.7,
+     "clutter": 11.0,
+     "trunk": 44.1,
+     "water": 41.9,
+     "pit": 310.1,
+     "nodrive": 310.1,
+     "rail": 132.6,
+     "border": 1664.0
+    },
+    "ride": {
+     "street": -0.15,
+     "over": 0.0,
+     "top": 0.01
+    },
+    "drive": 34,
+    "straight": 34
+   }
+  },
+  {
+   "slug": "baer-ursula",
+   "name": "Ursula an der Weltzeituhr",
+   "kind": "bear",
+   "ref": "mitte_all.bear.05",
+   "target": {
+    "x": 1119.98,
+    "z": 133.4,
+    "lat": 52.5213,
+    "lon": 13.413
+   },
+   "start": {
+    "x": 1112.4,
+    "z": 166.6,
+    "heading": 0.19,
+    "deg": 11,
+    "lat": 52.521002,
+    "lon": 13.412888
+   },
+   "how": "auto",
+   "road": "pedestrian",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 7.1,
+     "building": 7.6,
+     "clutter": 12.5,
+     "trunk": 37.2,
+     "water": 102.6,
+     "pit": 300.1,
+     "nodrive": 300.1,
+     "rail": 300.1,
+     "border": 1091.3
+    },
+    "ride": {
+     "street": -0.4,
+     "over": 0.0,
+     "top": 0.04
+    },
+    "drive": 34,
+    "straight": 34
+   }
+  },
+  {
+   "slug": "baer-hacki",
+   "name": "Hacki am Hackeschen Markt",
+   "kind": "bear",
+   "ref": "mitte_all.bear.06",
+   "target": {
+    "x": 339.38,
+    "z": -22.27,
+    "lat": 52.5227,
+    "lon": 13.4015
+   },
+   "start": {
+    "x": 308.6,
+    "z": -5.7,
+    "heading": 1.203,
+    "deg": 69,
+    "lat": 52.522551,
+    "lon": 13.401047
+   },
+   "how": "auto",
+   "road": "pedestrian Neue Promenade",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 2.5,
+     "building": 3.0,
+     "clutter": 11.0,
+     "trunk": 57.7,
+     "water": 147.1,
+     "pit": 273.4,
+     "nodrive": 273.4,
+     "rail": 273.4,
+     "border": 1893.9
+    },
+    "ride": {
+     "street": -1.15,
+     "over": 0.01,
+     "top": 1.1
+    },
+    "drive": 36,
+    "straight": 35
+   }
+  },
+  {
+   "slug": "baer-leo",
+   "name": "Leo am Leipziger Platz",
+   "kind": "bear",
+   "ref": "mitte_all.bear.07",
+   "target": {
+    "x": -1127.06,
+    "z": 1424.22,
+    "lat": 52.5097,
+    "lon": 13.3799
+   },
+   "start": {
+    "x": -1163.5,
+    "z": 1423.9,
+    "heading": 1.574,
+    "deg": 90,
+    "lat": 52.509703,
+    "lon": 13.379363
+   },
+   "how": "auto",
+   "road": "primary Leipziger Platz",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 20.8,
+     "building": 21.5,
+     "clutter": 14.8,
+     "trunk": 19.0,
+     "water": 120.3,
+     "pit": 256.0,
+     "nodrive": 256.0,
+     "rail": 256.0,
+     "border": 633.2
+    },
+    "ride": {
+     "street": -0.33,
+     "over": 0.0,
+     "top": 0.06
+    },
+    "drive": 34,
+    "straight": 36
+   }
+  },
+  {
+   "slug": "baer-niko",
+   "name": "Niko im Nikolaiviertel",
+   "kind": "bear",
+   "ref": "mitte_all.bear.08",
+   "target": {
+    "x": 672.06,
+    "z": 689.87,
+    "lat": 52.5163,
+    "lon": 13.4064
+   },
+   "start": {
+    "x": 686.8,
+    "z": 660.6,
+    "heading": 3.003,
+    "deg": 172,
+    "lat": 52.516563,
+    "lon": 13.406617
+   },
+   "how": "auto",
+   "road": "pedestrian Poststraße",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 4.3,
+     "building": 4.9,
+     "clutter": 12.3,
+     "trunk": 7.8,
+     "water": 82.5,
+     "pit": 272.3,
+     "nodrive": 272.3,
+     "rail": 163.9,
+     "border": 1395.0
+    },
+    "ride": {
+     "street": -0.44,
+     "over": 0.0,
+     "top": 0.25
+    },
+    "drive": 35,
+    "straight": 33
+   }
+  },
+  {
+   "slug": "baer-mona",
+   "name": "Mona im Monbijoupark",
+   "kind": "bear",
+   "ref": "mitte_all.bear.09",
+   "target": {
+    "x": 47.51,
+    "z": 11.13,
+    "lat": 52.5224,
+    "lon": 13.3972
+   },
+   "start": {
+    "x": 79.8,
+    "z": 21.6,
+    "heading": -1.262,
+    "deg": 288,
+    "lat": 52.522306,
+    "lon": 13.397676
+   },
+   "how": "auto",
+   "road": "footway",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 39.7,
+     "building": 40.9,
+     "clutter": 24.9,
+     "trunk": 5.8,
+     "water": 41.0,
+     "pit": 310.8,
+     "nodrive": 310.8,
+     "rail": 222.5,
+     "border": 2034.7
+    },
+    "ride": {
+     "street": -0.77,
+     "over": 0.0,
+     "top": 0.36
+    },
+    "drive": 34,
+    "straight": 34
+   }
+  },
+  {
+   "slug": "baer-hugo",
+   "name": "Hugo am Hauptbahnhof",
+   "kind": "bear",
+   "ref": "mitte_all.bear.10",
+   "target": {
+    "x": -1839.36,
+    "z": -189.52,
+    "lat": 52.5242,
+    "lon": 13.3694
+   },
+   "start": {
+    "x": -1808.8,
+    "z": -176.2,
+    "heading": -1.161,
+    "deg": 293,
+    "lat": 52.52408,
+    "lon": 13.36985
+   },
+   "how": "auto",
+   "road": "service",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 26.2,
+     "building": 27.6,
+     "clutter": 21.2,
+     "trunk": 76.1,
+     "water": 115.2,
+     "pit": 311.7,
+     "nodrive": 311.7,
+     "rail": 105.7,
+     "border": 395.8
+    },
+    "ride": {
+     "street": -0.18,
+     "over": 0.0,
+     "top": 0.13
+    },
+    "drive": 34,
+    "straight": 33
+   }
+  },
+  {
+   "slug": "baer-maxi",
+   "name": "Maxi im Köllnischen Park",
+   "kind": "bear",
+   "ref": "mitte_all.bear.11",
+   "target": {
+    "x": 1323.89,
+    "z": 1168.23,
+    "lat": 52.512,
+    "lon": 13.416
+   },
+   "start": {
+    "x": 1356.6,
+    "z": 1173.4,
+    "heading": -1.442,
+    "deg": 277,
+    "lat": 52.511953,
+    "lon": 13.416482
+   },
+   "how": "auto",
+   "road": "service",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 6.8,
+     "building": 7.4,
+     "clutter": 3.2,
+     "trunk": 49.0,
+     "water": 243.9,
+     "pit": 307.8,
+     "nodrive": 307.8,
+     "rail": 307.8,
+     "border": 845.9
+    },
+    "ride": {
+     "street": -0.57,
+     "over": 0.0,
+     "top": 0.16
+    },
+    "drive": 33,
+    "straight": 33
+   }
+  },
+  {
+   "slug": "baer-wilma",
+   "name": "Wilma im Weinbergspark",
+   "kind": "bear",
+   "ref": "mitte_all.bear.12",
+   "target": {
+    "x": 305.37,
+    "z": -1057.14,
+    "lat": 52.532,
+    "lon": 13.401
+   },
+   "start": {
+    "x": 310.5,
+    "z": -1021.2,
+    "heading": -0.116,
+    "deg": 353,
+    "lat": 52.531677,
+    "lon": 13.401076
+   },
+   "how": "auto",
+   "road": "footway",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 13.2,
+     "building": 13.7,
+     "clutter": 24.0,
+     "trunk": 5.0,
+     "water": 50.3,
+     "pit": 310.1,
+     "nodrive": 310.1,
+     "rail": 310.1,
+     "border": 1035.7
+    },
+    "ride": {
+     "street": -0.6,
+     "over": 0.03,
+     "top": 13.0
+    },
+    "drive": 36,
+    "straight": 36
+   }
+  },
+  {
+   "slug": "baer-hilde",
+   "name": "Hilde im Hinterhof",
+   "kind": "bear",
+   "ref": "mitte_all.bear.13",
+   "target": {
+    "x": 795.58,
+    "z": 1327.92,
+    "lat": 52.510566,
+    "lon": 13.408218
+   },
+   "start": {
+    "x": 787.7,
+    "z": 1272.7,
+    "heading": 2.797,
+    "deg": 160,
+    "lat": 52.511062,
+    "lon": 13.408102
+   },
+   "how": "auto",
+   "road": "footway",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 3.6,
+     "building": 4.3,
+     "clutter": 37.0,
+     "trunk": 87.1,
+     "water": 105.1,
+     "pit": 238.2,
+     "nodrive": 238.2,
+     "rail": 132.1,
+     "border": 783.0
+    },
+    "ride": {
+     "street": -0.69,
+     "over": 0.0,
+     "top": 0.17
+    },
+    "drive": 62,
+    "straight": 56
+   }
+  },
+  {
+   "slug": "baer-fritzi",
+   "name": "Fritzi am Kronprinzenpalais",
+   "kind": "bear",
+   "ref": "mitte_all.bear.14",
+   "target": {
+    "x": 49.56,
+    "z": 613.14,
+    "lat": 52.51699,
+    "lon": 13.39723
+   },
+   "start": {
+    "x": 72.7,
+    "z": 640.3,
+    "heading": -0.708,
+    "deg": 319,
+    "lat": 52.516746,
+    "lon": 13.397571
+   },
+   "how": "auto",
+   "road": "residential Niederlagstraße",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 2.5,
+     "building": 3.0,
+     "clutter": 14.1,
+     "trunk": 35.3,
+     "water": 63.5,
+     "pit": 316.1,
+     "nodrive": 316.1,
+     "rail": 89.2,
+     "border": 1415.7
+    },
+    "ride": {
+     "street": -0.61,
+     "over": 0.0,
+     "top": 0.06
+    },
+    "drive": 35,
+    "straight": 36
+   }
+  },
+  {
+   "slug": "baer-jana",
+   "name": "Jana an der Jannowitzbrücke",
+   "kind": "bear",
+   "ref": "mitte_all.bear.15",
+   "target": {
+    "x": 1748.16,
+    "z": 1018.99,
+    "lat": 52.51334,
+    "lon": 13.42225
+   },
+   "start": {
+    "x": 1754.9,
+    "z": 982.5,
+    "heading": -2.885,
+    "deg": 195,
+    "lat": 52.513668,
+    "lon": 13.422349
+   },
+   "how": "auto",
+   "road": "service",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 2.9,
+     "building": 7.6,
+     "clutter": 4.0,
+     "trunk": 36.8,
+     "water": 52.8,
+     "pit": 261.8,
+     "nodrive": 261.8,
+     "rail": 119.8,
+     "border": 448.6
+    },
+    "ride": {
+     "street": -0.57,
+     "over": 0.1,
+     "top": 2.77
+    },
+    "drive": 37,
+    "straight": 37
+   }
+  },
+  {
+   "slug": "baer-philippa",
+   "name": "Philippa am Campus Nord",
+   "kind": "bear",
+   "ref": "mitte_all.bear.16",
+   "target": {
+    "x": -924.38,
+    "z": -475.24,
+    "lat": 52.52677,
+    "lon": 13.38288
+   },
+   "start": {
+    "x": -891.4,
+    "z": -465.6,
+    "heading": -1.315,
+    "deg": 285,
+    "lat": 52.526683,
+    "lon": 13.383366
+   },
+   "how": "auto",
+   "road": "service",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 6.0,
+     "building": 7.0,
+     "clutter": 8.0,
+     "trunk": 44.2,
+     "water": 311.1,
+     "pit": 311.1,
+     "nodrive": 311.1,
+     "rail": 311.1,
+     "border": 1313.3
+    },
+    "ride": {
+     "street": -0.46,
+     "over": 0.0,
+     "top": 0.05
+    },
+    "drive": 35,
+    "straight": 34
+   }
+  },
+  {
+   "slug": "baer-lola",
+   "name": "Lola in der Albrechtstraße",
+   "kind": "bear",
+   "ref": "mitte_all.bear.18",
+   "target": {
+    "x": -755.0,
+    "z": 110.4,
+    "lat": 52.521507,
+    "lon": 13.385377
+   },
+   "start": {
+    "x": -775.5,
+    "z": 137.7,
+    "heading": 0.442,
+    "deg": 25,
+    "lat": 52.521262,
+    "lon": 13.385075
+   },
+   "how": "auto",
+   "road": "residential Albrechtstraße",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 4.0,
+     "building": 4.6,
+     "clutter": 7.4,
+     "trunk": 97.3,
+     "water": 41.7,
+     "pit": 287.8,
+     "nodrive": 287.8,
+     "rail": 190.7,
+     "border": 1429.6
+    },
+    "ride": {
+     "street": -0.72,
+     "over": 0.03,
+     "top": 1.65
+    },
+    "drive": 34,
+    "straight": 34
+   }
+  },
+  {
+   "slug": "baer-maura",
+   "name": "Maura an der Mauerstraße",
+   "kind": "bear",
+   "ref": "mitte_all.bear.19",
+   "target": {
+    "x": -589.75,
+    "z": 1508.77,
+    "lat": 52.508941,
+    "lon": 13.387814
+   },
+   "start": {
+    "x": -552.4,
+    "z": 1480.0,
+    "heading": -2.134,
+    "deg": 238,
+    "lat": 52.5092,
+    "lon": 13.388364
+   },
+   "how": "known",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 5.6,
+     "building": 6.2,
+     "clutter": 4.3,
+     "trunk": 17.6,
+     "water": 290.8,
+     "pit": 290.8,
+     "nodrive": 290.8,
+     "rail": 290.8,
+     "border": 576.1
+    },
+    "ride": {
+     "street": -0.7,
+     "over": 0.0,
+     "top": 0.42
+    },
+    "drive": 49,
+    "straight": 47
+   }
+  },
+  {
+   "slug": "checkpoint",
+   "name": "Checkpoint Charlie: Fotos am Wachhaus",
+   "kind": "photo",
+   "ref": "mitte_all.photo.1",
+   "target": {
+    "x": -415.65,
+    "z": 1672.2,
+    "lat": 52.507472,
+    "lon": 13.390378
+   },
+   "start": {
+    "x": -419.8,
+    "z": 1636.3,
+    "heading": 3.067,
+    "deg": 176,
+    "lat": 52.507795,
+    "lon": 13.390317
+   },
+   "how": "auto",
+   "road": "tertiary Friedrichstraße",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 12.8,
+     "building": 13.5,
+     "clutter": 7.5,
+     "trunk": 17.8,
+     "water": 253.1,
+     "pit": 253.1,
+     "nodrive": 253.1,
+     "rail": 253.1,
+     "border": 419.7
+    },
+    "ride": {
+     "street": -0.63,
+     "over": 0.0,
+     "top": 0.13
+    },
+    "drive": 34,
+    "straight": 36
+   }
+  },
+  {
+   "slug": "baer-lotte",
+   "name": "Lotte auf dem Lüders-Haus",
+   "kind": "bear",
+   "ref": "mitte_all.bear.17",
+   "roof": "bundestag",
+   "drive": 33,
+   "target": {
+    "x": -1191.5,
+    "z": 262.91,
+    "lat": 52.520136,
+    "lon": 13.378947
+   },
+   "start": {
+    "x": -1224.5,
+    "z": 262.9,
+    "heading": 1.5708,
+    "deg": 90,
+    "lat": 52.520136,
+    "lon": 13.378461,
+    "y": 60.52
+   },
+   "how": "known",
+   "check": {
+    "ok": true,
+    "clear": {
+     "deck": 20.0
+    }
+   }
+  },
+  {
+   "slug": "lola",
+   "name": "Garten in der Albrechtstraße (Hauseingang, Brunnen)",
+   "kind": "doorway",
+   "ref": "mitte_all.doorway.1",
+   "target": {
+    "x": -744.88,
+    "z": 111.98,
+    "lat": 52.521493,
+    "lon": 13.385526
+   },
+   "start": {
+    "x": -776.2,
+    "z": 135.9,
+    "heading": 0.565,
+    "deg": 32,
+    "lat": 52.521278,
+    "lon": 13.385065
+   },
+   "how": "auto",
+   "road": "residential Albrechtstraße",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 4.0,
+     "building": 4.5,
+     "clutter": 8.6,
+     "trunk": 98.4,
+     "water": 43.8,
+     "pit": 278.7,
+     "nodrive": 278.7,
+     "rail": 190.8,
+     "border": 1428.8
+    },
+    "ride": {
+     "street": -0.68,
+     "over": 0.0,
+     "top": 0.5
+    },
+    "drive": 40,
+    "straight": 39
+   }
+  },
+  {
+   "slug": "weltballon",
+   "name": "Weltballon (E: mitfahren)",
+   "kind": "balloon",
+   "ref": null,
+   "target": {
+    "x": -704.92,
+    "z": 1621.03,
+    "lat": 52.507932,
+    "lon": 13.386118
+   },
+   "start": {
+    "x": -757.5,
+    "z": 1638.2,
+    "heading": 1.22,
+    "deg": 70,
+    "lat": 52.507778,
+    "lon": 13.385344
+   },
+   "how": "auto",
+   "road": "secondary Wilhelmstraße",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 9.8,
+     "building": 10.3,
+     "clutter": 12.0,
+     "trunk": 51.1,
+     "water": 261.0,
+     "pit": 261.0,
+     "nodrive": 261.0,
+     "rail": 261.0,
+     "border": 418.3
+    },
+    "ride": {
+     "street": -0.46,
+     "over": 0.08,
+     "top": 1.82
+    },
+    "drive": 46,
+    "straight": 55
+   }
+  },
+  {
+   "slug": "schuldenuhr",
+   "name": "Schuldenuhr (Reinhardtstraße 52)",
+   "kind": "sight",
+   "ref": null,
+   "target": {
+    "x": -1276.19,
+    "z": 13.03,
+    "lat": 52.522381,
+    "lon": 13.377698
+   },
+   "start": {
+    "x": -1269.9,
+    "z": 26.1,
+    "heading": -0.47,
+    "deg": 333,
+    "lat": 52.522264,
+    "lon": 13.377791
+   },
+   "how": "known",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 9.5,
+     "building": 10.0,
+     "clutter": 59.2,
+     "trunk": 83.2,
+     "water": 111.4,
+     "pit": 293.9,
+     "nodrive": 293.9,
+     "rail": 103.6,
+     "border": 934.9
+    },
+    "ride": {
+     "street": -1.47,
+     "over": 0.0,
+     "top": 0.56
+    },
+    "drive": 12,
+    "straight": 15
+   }
+  },
+  {
+   "slug": "nabu",
+   "name": "Storchennest auf dem NABU-Haus (Charitéstraße 3)",
+   "kind": "sight",
+   "ref": null,
+   "target": {
+    "x": -1214.38,
+    "z": -42.62,
+    "lat": 52.522882,
+    "lon": 13.378609
+   },
+   "start": {
+    "x": -1200.4,
+    "z": -49.7,
+    "heading": -0.596,
+    "deg": 326,
+    "lat": 52.522945,
+    "lon": 13.378815
+   },
+   "how": "known",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 4.9,
+     "building": 5.3,
+     "clutter": 30.4,
+     "trunk": 35.9,
+     "water": 209.1,
+     "pit": 285.7,
+     "nodrive": 285.7,
+     "rail": 198.6,
+     "border": 1004.3
+    },
+    "ride": {
+     "street": -0.59,
+     "over": 0.0,
+     "top": 0.21
+    },
+    "drive": 0,
+    "straight": 16
+   }
+  },
+  {
+   "slug": "berlinale",
+   "name": "Berlinale: roter Teppich am Theater am Potsdamer Platz",
+   "kind": "sight",
+   "ref": null,
+   "target": {
+    "x": -1657.33,
+    "z": 1688.87,
+    "lat": 52.50732,
+    "lon": 13.372091
+   },
+   "start": {
+    "x": -1630.4,
+    "z": 1662.2,
+    "heading": -2.352,
+    "deg": 225,
+    "lat": 52.50756,
+    "lon": 13.372488
+   },
+   "how": "known",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 23.8,
+     "building": 24.2,
+     "clutter": 4.6,
+     "trunk": 20.3,
+     "water": 11.7,
+     "pit": 284.3,
+     "nodrive": 284.3,
+     "rail": 284.3,
+     "border": 393.5
+    },
+    "ride": {
+     "street": -1.38,
+     "over": 0.0,
+     "top": 0.27
+    },
+    "drive": 34,
+    "straight": 38
+   }
+  },
+  {
+   "slug": "mahnmal",
+   "name": "Denkmal für die ermordeten Juden Europas (nicht befahrbar)",
+   "kind": "nodrive",
+   "ref": "nodrive:Denkmal für die ermordeten Juden Europas",
+   "target": {
+    "x": -1185.08,
+    "z": 939.98,
+    "lat": 52.514051,
+    "lon": 13.379044
+   },
+   "start": {
+    "x": -1127.4,
+    "z": 853.5,
+    "heading": -2.395,
+    "deg": 223,
+    "lat": 52.514829,
+    "lon": 13.379893
+   },
+   "how": "auto",
+   "road": "primary Behrenstraße",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 10.7,
+     "building": 11.3,
+     "clutter": 5.0,
+     "trunk": 24.4,
+     "water": 279.7,
+     "pit": 125.4,
+     "nodrive": 32.4,
+     "rail": 279.7,
+     "border": 1077.1
+    },
+    "ride": {
+     "street": -0.27,
+     "over": 0.0,
+     "top": 0.1
+    },
+    "drive": 35,
+    "straight": 104
+   }
+  },
+  {
+   "slug": "sbahn",
+   "name": "S-Bahn: Tür an der Jannowitzbrücke",
+   "kind": "sbahn",
+   "ref": "sbahn-jannowitzbruecke",
+   "target": {
+    "x": 1472.8,
+    "z": 886.9,
+    "lat": 52.514528,
+    "lon": 13.418195
+   },
+   "start": {
+    "x": 1456.43,
+    "z": 887.69,
+    "heading": 1.6811,
+    "deg": 96,
+    "lat": 52.514521,
+    "lon": 13.417953
+   },
+   "how": "door",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 9.0,
+     "building": 9.2,
+     "clutter": 8.8,
+     "trunk": 49.7,
+     "water": 12.5,
+     "pit": 269.7,
+     "nodrive": 269.7,
+     "rail": 11.0,
+     "border": 746.5
+    },
+    "ride": {
+     "street": -0.13,
+     "over": 0.0,
+     "top": 0.87
+    },
+    "drive": 14,
+    "straight": 16,
+    "corridor": {
+     "wall": 3.0,
+     "clutter": 6.32,
+     "trunk": 45.31
+    }
+   }
+  },
+  {
+   "slug": "sbahn-alexanderplatz",
+   "name": "S-Bahn: Tür am Alexanderplatz",
+   "kind": "sbahn",
+   "ref": "sbahn-alexanderplatz",
+   "target": {
+    "x": 1001.05,
+    "z": 84.62,
+    "lat": 52.521739,
+    "lon": 13.411248
+   },
+   "start": {
+    "x": 1008.96,
+    "z": 71.51,
+    "heading": -2.6619,
+    "deg": 207,
+    "lat": 52.521856,
+    "lon": 13.411365
+   },
+   "how": "door",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 11.7,
+     "building": 12.0,
+     "clutter": 16.3,
+     "trunk": 5.0,
+     "water": 85.0,
+     "pit": 278.0,
+     "nodrive": 278.0,
+     "rail": 278.0,
+     "border": 1194.2
+    },
+    "ride": {
+     "street": -0.45,
+     "over": 0.0,
+     "top": 0.14
+    },
+    "drive": 13,
+    "straight": 15,
+    "corridor": {
+     "wall": 4.03,
+     "clutter": 17.72,
+     "trunk": 7.5
+    }
+   }
+  },
+  {
+   "slug": "sbahn-hackescher-markt",
+   "name": "S-Bahn: Tür am Hackeschen Markt",
+   "kind": "sbahn",
+   "ref": "sbahn-hackescher-markt",
+   "target": {
+    "x": 484.49,
+    "z": -37.51,
+    "lat": 52.522837,
+    "lon": 13.403638
+   },
+   "start": {
+    "x": 498.64,
+    "z": -37.3,
+    "heading": -1.7603,
+    "deg": 259,
+    "lat": 52.522835,
+    "lon": 13.403846
+   },
+   "how": "door",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 9.6,
+     "building": 10.7,
+     "clutter": 8.5,
+     "trunk": 42.3,
+     "water": 291.1,
+     "pit": 291.1,
+     "nodrive": 291.1,
+     "rail": 291.1,
+     "border": 1703.8
+    },
+    "ride": {
+     "street": -0.53,
+     "over": 0.0,
+     "top": 0.37
+    },
+    "drive": 12,
+    "straight": 14,
+    "corridor": {
+     "wall": 3.35,
+     "clutter": 4.61,
+     "trunk": 36.07
+    }
+   }
+  },
+  {
+   "slug": "sbahn-friedrichstrasse",
+   "name": "S-Bahn: Tür an der Friedrichstraße",
+   "kind": "sbahn",
+   "ref": "sbahn-friedrichstrasse",
+   "target": {
+    "x": -685.45,
+    "z": 203.57,
+    "lat": 52.52067,
+    "lon": 13.386402
+   },
+   "start": {
+    "x": -674.4,
+    "z": 194.06,
+    "heading": -2.1549,
+    "deg": 237,
+    "lat": 52.520756,
+    "lon": 13.386565
+   },
+   "how": "door",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 15.5,
+     "building": 16.5,
+     "clutter": 4.3,
+     "trunk": 75.0,
+     "water": 19.8,
+     "pit": 282.8,
+     "nodrive": 282.8,
+     "rail": 135.8,
+     "border": 1530.2
+    },
+    "ride": {
+     "street": -0.45,
+     "over": 0.0,
+     "top": 0.2
+    },
+    "drive": 12,
+    "straight": 15,
+    "corridor": {
+     "wall": 17.51,
+     "clutter": 6.02,
+     "trunk": 66.67
+    }
+   }
+  },
+  {
+   "slug": "sbahn-hauptbahnhof",
+   "name": "S-Bahn: Tür am Hauptbahnhof",
+   "kind": "sbahn",
+   "ref": "sbahn-hauptbahnhof",
+   "target": {
+    "x": -1804.67,
+    "z": -208.09,
+    "lat": 52.524367,
+    "lon": 13.369911
+   },
+   "start": {
+    "x": -1832.5,
+    "z": -176.2,
+    "heading": 0.766,
+    "deg": 44,
+    "lat": 52.52408,
+    "lon": 13.369501
+   },
+   "how": "known",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 22.0,
+     "building": 22.5,
+     "clutter": 14.5,
+     "trunk": 52.1,
+     "water": 125.2,
+     "pit": 287.6,
+     "nodrive": 287.6,
+     "rail": 121.3,
+     "border": 372.0
+    },
+    "ride": {
+     "street": -0.23,
+     "over": 0.0,
+     "top": 0.07
+    },
+    "drive": 40,
+    "straight": 42,
+    "corridor": {
+     "wall": 3.61,
+     "clutter": 6.36,
+     "trunk": 54.65
+    }
+   }
+  },
+  {
+   "slug": "tiefgarage",
+   "name": "Tiefgarage Am Friedrichshain",
+   "kind": "sbahn",
+   "ref": null,
+   "target": {
+    "x": 2078.35,
+    "z": -680.36,
+    "lat": 52.52861,
+    "lon": 13.427124
+   },
+   "start": {
+    "x": 2085.0,
+    "z": -660.0,
+    "heading": -0.316,
+    "deg": 342,
+    "lat": 52.528427,
+    "lon": 13.427222
+   },
+   "how": "known",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 10.4,
+     "building": 11.1,
+     "clutter": 8.0,
+     "trunk": 8.7,
+     "water": 45.7,
+     "pit": 300.0,
+     "nodrive": 300.0,
+     "rail": 300.0,
+     "border": 118.4
+    },
+    "ride": {
+     "street": -3.45,
+     "over": 0.0,
+     "top": 0.04
+    },
+    "drive": 19,
+    "straight": 21
+   }
+  },
+  {
+   "slug": "baugrube-wilhelmstrasse",
+   "name": "Baugrube Wilhelmstraße",
+   "kind": "pit",
+   "ref": "pit:0,1",
+   "target": {
+    "x": -975.1,
+    "z": 864.11,
+    "lat": 52.514734,
+    "lon": 13.382137
+   },
+   "start": {
+    "x": -1015.0,
+    "z": 857.0,
+    "heading": 1.5708,
+    "deg": 90,
+    "lat": 52.514798,
+    "lon": 13.381549
+   },
+   "how": "known",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 19.4,
+     "building": 20.2,
+     "clutter": 14.5,
+     "trunk": 31.9,
+     "water": 248.3,
+     "pit": 18.4,
+     "nodrive": 136.3,
+     "rail": 248.3,
+     "border": 1189.5
+    },
+    "ride": {
+     "street": -0.38,
+     "over": 0.0,
+     "top": 0.8
+    },
+    "drive": 19,
+    "straight": 41
+   }
+  },
+  {
+   "slug": "baugrube-elisabeth-selbert-haus",
+   "name": "Baugrube Elisabeth-Selbert-Haus (Ostseite offen)",
+   "kind": "pit",
+   "ref": "pit:2",
+   "target": {
+    "x": -887.29,
+    "z": 597.6,
+    "lat": 52.517129,
+    "lon": 13.383429
+   },
+   "start": {
+    "x": -852.0,
+    "z": 636.5,
+    "heading": -0.144,
+    "deg": 352,
+    "lat": 52.516779,
+    "lon": 13.383949
+   },
+   "how": "auto",
+   "road": "residential Schadowstraße",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 19.4,
+     "building": 20.0,
+     "clutter": 9.6,
+     "trunk": 10.6,
+     "water": 333.1,
+     "pit": 21.3,
+     "nodrive": 333.1,
+     "rail": 333.1,
+     "border": 1353.8
+    },
+    "ride": {
+     "street": -0.51,
+     "over": 0.0,
+     "top": 0.07
+    },
+    "drive": 35,
+    "straight": 53
+   }
+  },
+  {
+   "slug": "tunnel-tiergarten-nord",
+   "name": "Tunnel Tiergarten Spreebogen, Nordeinfahrt (Minna-Cauer-Straße)",
+   "kind": "tunnel",
+   "ref": "tunnel:t3-in-0",
+   "target": {
+    "x": -1964.15,
+    "z": -440.92,
+    "lat": 52.526459,
+    "lon": 13.36756
+   },
+   "start": {
+    "x": -1956.0,
+    "z": -571.0,
+    "heading": -3.02,
+    "deg": 187,
+    "lat": 52.527628,
+    "lon": 13.367679
+   },
+   "how": "known",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 31.8,
+     "building": 32.4,
+     "clutter": 12.5,
+     "trunk": 11.5,
+     "water": 218.0,
+     "pit": 218.0,
+     "nodrive": 218.0,
+     "rail": 218.0,
+     "border": 249.5
+    },
+    "ride": {
+     "street": -0.4,
+     "over": 0.0,
+     "top": 0.05
+    },
+    "drive": 129,
+    "straight": 130
+   }
+  },
+  {
+   "slug": "tunnel-tiergarten-sued",
+   "name": "Tunnel Tiergarten Spreebogen, Südeinfahrt (Schöneberger Ufer)",
+   "kind": "tunnel",
+   "ref": "tunnel:t2-in-0",
+   "target": {
+    "x": -1638.84,
+    "z": 1820.81,
+    "lat": 52.506135,
+    "lon": 13.372364
+   },
+   "start": {
+    "x": -1667.0,
+    "z": 1947.0,
+    "heading": 0.66,
+    "deg": 38,
+    "lat": 52.505001,
+    "lon": 13.37195
+   },
+   "how": "known",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 43.2,
+     "building": 54.3,
+     "clutter": 8.8,
+     "trunk": 34.0,
+     "water": 10.8,
+     "pit": 367.1,
+     "nodrive": 367.1,
+     "rail": 367.1,
+     "border": 108.6
+    },
+    "ride": {
+     "street": 0.96,
+     "over": 0.0,
+     "top": 0.36
+    },
+    "drive": 134,
+    "straight": 129
+   }
+  },
+  {
+   "slug": "tunnel-alexanderplatz",
+   "name": "Tunnel Alexanderplatz (Grunerstraße)",
+   "kind": "tunnel",
+   "ref": "tunnel:t1-in-0",
+   "target": {
+    "x": 1234.02,
+    "z": 240.97,
+    "lat": 52.520333,
+    "lon": 13.41468
+   },
+   "start": {
+    "x": 1134.0,
+    "z": 323.0,
+    "heading": 0.94,
+    "deg": 54,
+    "lat": 52.519596,
+    "lon": 13.413206
+   },
+   "how": "known",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 23.8,
+     "building": 24.4,
+     "clutter": 7.2,
+     "trunk": 69.3,
+     "water": 260.5,
+     "pit": 297.7,
+     "nodrive": 297.7,
+     "rail": 297.7,
+     "border": 1068.8
+    },
+    "ride": {
+     "street": -0.22,
+     "over": 0.0,
+     "top": 0.06
+    },
+    "drive": 130,
+    "straight": 129
+   }
+  },
+  {
+   "slug": "heinemann-bruecke",
+   "name": "Gustav-Heinemann-Brücke (befahrbare Fußgängerbrücke)",
+   "kind": "bridge",
+   "ref": "bridge:Gustav-Heinemann-Brücke",
+   "target": {
+    "x": -1747.29,
+    "z": -43.91,
+    "lat": 52.522892,
+    "lon": 13.370757
+   },
+   "start": {
+    "x": -1752.0,
+    "z": -119.6,
+    "heading": 3.042,
+    "deg": 174,
+    "lat": 52.523572,
+    "lon": 13.370687
+   },
+   "how": "auto",
+   "road": "tertiary Friedrich-List-Ufer",
+   "check": {
+    "ok": true,
+    "clear": {
+     "wall": 20.4,
+     "building": 20.8,
+     "clutter": 6.7,
+     "trunk": 87.2,
+     "water": 41.7,
+     "pit": 229.4,
+     "nodrive": 229.4,
+     "rail": 29.7,
+     "border": 453.8
+    },
+    "ride": {
+     "street": 2.14,
+     "over": 0.0,
+     "top": 0.48
+    },
+    "drive": 75,
+    "straight": 76
+   }
+  },
+  {
+   "slug": "bundestag-dach",
+   "name": "Bundestag-Dach: Paul-Löbe-Haus → Spree-Skywalk → Marie-Elisabeth-Lüders-Haus",
+   "kind": "roof",
+   "ref": "roof:bundestag",
+   "roof": "bundestag",
+   "target": {
+    "x": -1582.0,
+    "z": 259.4,
+    "lat": 52.520167,
+    "lon": 13.373194
+   },
+   "start": {
+    "x": -1530.38,
+    "z": 261.08,
+    "heading": 1.5708,
+    "deg": 90,
+    "lat": 52.520152,
+    "lon": 13.373954,
+    "y": 60.4
+   },
+   "how": "known",
+   "check": {
+    "ok": true,
+    "clear": {
+     "deck": 20.0
+    }
+   }
+  }
+ ]
+}

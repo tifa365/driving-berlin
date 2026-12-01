@@ -1,0 +1,119 @@
+{
+ "level": "mitte_all",
+ "frame": "level x = east, z = -north, y = mesh height (m); heading clockwise from north (rad), the direction the clock faces / the storks look",
+ "note": "built by build_sights.py; decorations without colliders (js/sights.js)",
+ "clock": {
+  "x": -1276.41,
+  "z": 13.38,
+  "y": 37.09,
+  "street": 32.99,
+  "heading": 2.8827,
+  "deg": 165.2,
+  "tilt": 15.0,
+  "width": 6.6,
+  "height": 1.6,
+  "lat": 52.5223783,
+  "lon": 13.3776949,
+  "back": 1.03,
+  "numbers": {
+   "base": 2638033084257,
+   "at": "2026-01-13T12:00:00+01:00",
+   "rate": 6918,
+   "perCapita": 31596
+  },
+  "source": "OSM node 11147824382 ('Die Schuldenuhr Deutschlands') = vertex of the footprint of Reinhardtstraße 52; facade line and street level from the L1 mesh",
+  "view": {
+   "x": -1269.9,
+   "z": 26.1,
+   "heading": -0.47,
+   "deg": 333
+  }
+ },
+ "nest": {
+  "x": -1214.38,
+  "z": -42.62,
+  "y": 55.67,
+  "ground": 33.42,
+  "heading": 0.9751,
+  "deg": 55.9,
+  "radius": 1.0,
+  "stork": 2.3,
+  "lat": 52.5228817,
+  "lon": 13.3786086,
+  "source": "OSM node 2125030602 ('Naturschutzbund Deutschland', Charitéstraße 3) in its footprint; highest flat roof part of the L1 mesh, the point of it nearest the street",
+  "view": {
+   "x": -1200.4,
+   "z": -49.7,
+   "heading": -0.596,
+   "deg": 326
+  }
+ },
+ "berlinale": {
+  "x": -1657.33,
+  "z": 1688.87,
+  "street": 35.27,
+  "heading": 0.7894,
+  "deg": 45.2,
+  "lat": 52.5073203,
+  "lon": 13.3720913,
+  "building": {
+   "building": "commercial",
+   "osm": "way/22989988"
+  },
+  "theatre": {
+   "name": "Theater am Potsdamer Platz",
+   "alt_name": "Berlinale Palast",
+   "amenity": "theatre",
+   "addr:street": "Marlene-Dietrich-Platz",
+   "addr:housenumber": "1",
+   "osm": "node/1336883756"
+  },
+  "found": "theatre within 80 m (its footprint), the facade nearest the car",
+  "canopy": true,
+  "carpet": {
+   "x": -1640.39,
+   "z": 1672.07,
+   "width": 3.2,
+   "length": 12.0,
+   "step": 1.0,
+   "y": [
+    34.082,
+    34.07,
+    34.059,
+    34.047,
+    34.035,
+    34.024,
+    34.012,
+    34.0,
+    33.989,
+    33.977,
+    33.966,
+    33.954,
+    33.942
+   ]
+  },
+  "banner": {
+   "x": -1638.94,
+   "z": 1670.63,
+   "ground": 34.06,
+   "y": 44.46,
+   "heading": 0.7894,
+   "width": 9.0,
+   "height": 1.8,
+   "tilt": 8.0,
+   "text": "Berlinale!",
+   "truss": true
+  },
+  "bear": {
+   "side": 1,
+   "height": 2.0
+  },
+  "source": "owner's car pose (-1647.37, 1679.04, -1.881); theatre within 80 m (its footprint), the facade nearest the car; OSM footprint + entrance node, L1 mesh wall / canopy line; carpet height = one straight line fitted to the open mesh ground",
+  "view": {
+   "x": -1630.5,
+   "z": 1662.2,
+   "heading": -2.352,
+   "deg": 225
+  }
+ }
+}

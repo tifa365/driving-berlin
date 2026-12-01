@@ -1,0 +1,84 @@
+{
+ "level": "mitte_all",
+ "buildings": 9681,
+ "dropped": {
+  "building=roof": 268,
+  "building=bridge": 26,
+  "underground / on a roof": 14,
+  "outside the level": 1630,
+  "station hall / on a bridge (layer > 0)": 9,
+  "building=canopy": 1,
+  "raised (min_height / min_level)": 23,
+  "tiny (< 6 m2)": 2658,
+  "building=carport": 3,
+  "building=viaduct": 22
+ },
+ "carved": {
+  "road": {
+   "gaps": 1650,
+   "m": 7415
+  },
+  "passage": {
+   "gaps": 684,
+   "m": 4740
+  },
+  "road-under": {
+   "gaps": 763,
+   "m": 5131
+  },
+  "raised part (no wall below)": {
+   "gaps": 189,
+   "m": 1506
+  },
+  "S-Bahn doorway": {
+   "gaps": 3,
+   "m": 13
+  },
+  "S-Bahn doorway (build_sbahn --carve-doors)": {
+   "doors": 5,
+   "segments cut": 6,
+   "closed": "Friedrichstrasse hotel doorway (way 65598154) closed 2026-11-21",
+   "later": [
+    {
+     "doors": [
+      "sbahn-friedrichstrasse"
+     ],
+     "segments cut": 0
+    }
+   ]
+  }
+ },
+ "openedByParts": 78,
+ "gateways": [],
+ "checks": {
+  "roadSamples": 203991,
+  "roadInside": 1,
+  "roadTight": 0,
+  "roadUnreachable": 0,
+  "unreachableWays": [],
+  "spots": 44,
+  "problems": []
+ },
+ "file": "walls.bin",
+ "scale": 0.1,
+ "wallHalf": 0.3,
+ "bytes": 1290472,
+ "segments": {
+  "offset": 0,
+  "count": 96040
+ },
+ "ringLen": {
+  "offset": 768320,
+  "count": 10669
+ },
+ "rings": {
+  "offset": 810996,
+  "count": 108254
+ },
+ "corridors": {
+  "offset": 1244012,
+  "count": 4646
+ },
+ "source": "OpenStreetMap building=* / building:part / highway (local extract via osmium), (c) OpenStreetMap contributors, ODbL",
+ "format": "little endian int16 in 1/10 m, level frame (x = east, z = -north): segments x0 z0 x1 z1 (Box2D boxes 2 * wallHalf thick); ringLen int32 (negative = courtyard) + rings x z (inside test: outer count > courtyard count); corridors x0 z0 x1 z1 r (carved passages: never inside)"
+}

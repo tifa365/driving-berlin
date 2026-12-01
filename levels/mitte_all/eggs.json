@@ -1,0 +1,615 @@
+{
+ "level": "mitte_all",
+ "frame": "level x = east, z = -north (metres); heading clockwise from north (rad)",
+ "note": "built by build_eggs.py; easter eggs: football pitches and the Berlin bear hunt",
+ "items": [
+  {
+   "id": "mitte_all.bear.01",
+   "kind": "bear",
+   "name": "Republika am Platz der Republik",
+   "hint": "am Rand einer großen Wiese im Westen",
+   "lat": 52.51918,
+   "lon": 13.3725,
+   "x": -1629.14,
+   "z": 369.17,
+   "paint": 5,
+   "area": {
+    "x": -1632.66,
+    "z": 413.05,
+    "lat": 52.518786,
+    "lon": 13.372448,
+    "radius": 80.0
+   }
+  },
+  {
+   "id": "mitte_all.bear.02",
+   "kind": "bear",
+   "name": "Paula am Pariser Platz",
+   "hint": "wo das berühmteste Tor der Stadt steht",
+   "lat": 52.5163,
+   "lon": 13.3792,
+   "x": -1174.41,
+   "z": 689.78,
+   "paint": 6,
+   "area": {
+    "x": -1158.79,
+    "z": 681.88,
+    "lat": 52.516371,
+    "lon": 13.37943,
+    "radius": 80.0
+   }
+  },
+  {
+   "id": "mitte_all.bear.03",
+   "kind": "bear",
+   "name": "Gustav am Gendarmenmarkt",
+   "hint": "zwischen zwei Domen",
+   "lat": 52.514,
+   "lon": 13.393,
+   "x": -237.61,
+   "z": 945.85,
+   "paint": 7,
+   "area": {
+    "x": -184.57,
+    "z": 933.89,
+    "lat": 52.514107,
+    "lon": 13.393781,
+    "radius": 80.0
+   }
+  },
+  {
+   "id": "mitte_all.bear.04",
+   "kind": "bear",
+   "name": "Luise im Lustgarten",
+   "hint": "vor einem Museum auf einer Insel",
+   "lat": 52.51905,
+   "lon": 13.3988,
+   "x": 156.13,
+   "z": 383.9,
+   "paint": 8,
+   "area": {
+    "x": 136.06,
+    "z": 434.77,
+    "lat": 52.518593,
+    "lon": 13.398504,
+    "radius": 80.0
+   }
+  },
+  {
+   "id": "mitte_all.bear.05",
+   "kind": "bear",
+   "name": "Ursula an der Weltzeituhr",
+   "hint": "wo man die Uhrzeit der ganzen Welt ablesen kann",
+   "lat": 52.5213,
+   "lon": 13.413,
+   "x": 1119.98,
+   "z": 133.4,
+   "paint": 9,
+   "area": {
+    "x": 1104.79,
+    "z": 152.52,
+    "lat": 52.521128,
+    "lon": 13.412776,
+    "radius": 80.0
+   }
+  },
+  {
+   "id": "mitte_all.bear.06",
+   "kind": "bear",
+   "name": "Hacki am Hackeschen Markt",
+   "hint": "an einem Bahnhof mit einem Markt im Namen",
+   "lat": 52.5227,
+   "lon": 13.4015,
+   "x": 339.38,
+   "z": -22.27,
+   "paint": 10,
+   "area": {
+    "x": 376.84,
+    "z": -53.18,
+    "lat": 52.522978,
+    "lon": 13.402052,
+    "radius": 80.0
+   }
+  },
+  {
+   "id": "mitte_all.bear.07",
+   "kind": "bear",
+   "name": "Leo am Leipziger Platz",
+   "hint": "auf einem achteckigen Platz",
+   "lat": 52.5097,
+   "lon": 13.3799,
+   "x": -1127.06,
+   "z": 1424.22,
+   "paint": 11,
+   "area": {
+    "x": -1143.41,
+    "z": 1425.63,
+    "lat": 52.509687,
+    "lon": 13.379659,
+    "radius": 80.0
+   }
+  },
+  {
+   "id": "mitte_all.bear.08",
+   "kind": "bear",
+   "name": "Niko im Nikolaiviertel",
+   "hint": "im ältesten Viertel der Stadt, nah am Wasser",
+   "lat": 52.5163,
+   "lon": 13.4064,
+   "x": 672.06,
+   "z": 689.87,
+   "paint": 12,
+   "area": {
+    "x": 713.75,
+    "z": 667.49,
+    "lat": 52.516501,
+    "lon": 13.407014,
+    "radius": 80.0
+   }
+  },
+  {
+   "id": "mitte_all.bear.09",
+   "kind": "bear",
+   "name": "Mona im Monbijoupark",
+   "hint": "in einem Park an der Spree, gegenüber der Museumsinsel",
+   "lat": 52.5224,
+   "lon": 13.3972,
+   "x": 47.51,
+   "z": 11.13,
+   "paint": 13,
+   "area": {
+    "x": 48.28,
+    "z": 52.79,
+    "lat": 52.522026,
+    "lon": 13.397211,
+    "radius": 80.0
+   }
+  },
+  {
+   "id": "mitte_all.bear.10",
+   "kind": "bear",
+   "name": "Hugo am Hauptbahnhof",
+   "hint": "vor einem großen gläsernen Bahnhof im Westen",
+   "lat": 52.5242,
+   "lon": 13.3694,
+   "x": -1839.36,
+   "z": -189.52,
+   "paint": 14,
+   "area": {
+    "x": -1828.7,
+    "z": -146.0,
+    "lat": 52.523809,
+    "lon": 13.369557,
+    "radius": 80.0
+   }
+  },
+  {
+   "id": "mitte_all.bear.11",
+   "kind": "bear",
+   "name": "Maxi im Köllnischen Park",
+   "hint": "wo früher echte Bären wohnten",
+   "lat": 52.512,
+   "lon": 13.416,
+   "x": 1323.89,
+   "z": 1168.23,
+   "paint": 15,
+   "area": {
+    "x": 1293.82,
+    "z": 1176.99,
+    "lat": 52.511921,
+    "lon": 13.415557,
+    "radius": 80.0
+   }
+  },
+  {
+   "id": "mitte_all.bear.12",
+   "kind": "bear",
+   "name": "Wilma im Weinbergspark",
+   "hint": "auf einem Hügel im Norden, wo einst Wein wuchs",
+   "lat": 52.532,
+   "lon": 13.401,
+   "x": 305.37,
+   "z": -1057.14,
+   "paint": 16,
+   "area": {
+    "x": 271.79,
+    "z": -1081.54,
+    "lat": 52.532219,
+    "lon": 13.400505,
+    "radius": 80.0
+   }
+  },
+  {
+   "id": "mitte_all.bear.13",
+   "kind": "bear",
+   "name": "Hilde im Hinterhof",
+   "hint": "in einem Hinterhof südlich der Spree",
+   "lat": 52.510566,
+   "lon": 13.408218,
+   "x": 795.58,
+   "z": 1327.92,
+   "paint": 17,
+   "area": {
+    "x": 795.35,
+    "z": 1289.86,
+    "lat": 52.510908,
+    "lon": 13.408215,
+    "radius": 80.0
+   }
+  },
+  {
+   "id": "mitte_all.bear.14",
+   "kind": "bear",
+   "name": "Fritzi am Kronprinzenpalais",
+   "hint": "hinter einem Palais, nicht weit vom Schinkelplatz",
+   "lat": 52.51699,
+   "lon": 13.39723,
+   "x": 49.56,
+   "z": 613.14,
+   "paint": 0,
+   "area": {
+    "x": 72.12,
+    "z": 577.18,
+    "lat": 52.517313,
+    "lon": 13.397562,
+    "radius": 80.0
+   }
+  },
+  {
+   "id": "mitte_all.bear.15",
+   "kind": "bear",
+   "name": "Jana an der Jannowitzbrücke",
+   "hint": "im Schatten der Stadtbahn, nicht weit vom Wasser",
+   "lat": 52.51334,
+   "lon": 13.42225,
+   "x": 1748.16,
+   "z": 1018.99,
+   "paint": 3,
+   "area": {
+    "x": 1748.47,
+    "z": 1035.87,
+    "lat": 52.513188,
+    "lon": 13.422255,
+    "radius": 80.0
+   }
+  },
+  {
+   "id": "mitte_all.bear.16",
+   "kind": "bear",
+   "name": "Philippa am Campus Nord",
+   "hint": "auf einem grünen Uni-Campus nördlich der Spree",
+   "lat": 52.52677,
+   "lon": 13.38288,
+   "x": -924.38,
+   "z": -475.24,
+   "paint": 2,
+   "area": {
+    "x": -938.92,
+    "z": -485.27,
+    "lat": 52.52686,
+    "lon": 13.382666,
+    "radius": 80.0
+   }
+  },
+  {
+   "id": "mitte_all.bear.17",
+   "kind": "bear",
+   "name": "Lotte auf dem Lüders-Haus",
+   "hint": "ganz oben am Ende der Fahrt über die Dächer, wo sonst nur Abgeordnete hinkommen",
+   "lat": 52.520136,
+   "lon": 13.378947,
+   "x": -1191.5,
+   "z": 262.91,
+   "paint": 3,
+   "roof": "bundestag",
+   "y": 60.56,
+   "area": {
+    "x": -1175.87,
+    "z": 255.01,
+    "lat": 52.520207,
+    "lon": 13.379177,
+    "radius": 80.0
+   }
+  },
+  {
+   "id": "mitte_all.bear.18",
+   "kind": "bear",
+   "name": "Lola in der Albrechtstraße",
+   "hint": "in einem Garten hinter einem Zaun, wo ein Brunnen plätschert und jemand gleich losrennt",
+   "lat": 52.521507,
+   "lon": 13.385377,
+   "x": -755.0,
+   "z": 110.4,
+   "paint": 4,
+   "area": {
+    "x": -747.89,
+    "z": 124.67,
+    "lat": 52.521379,
+    "lon": 13.385482,
+    "radius": 80.0
+   }
+  },
+  {
+   "id": "mitte_all.bear.19",
+   "kind": "bear",
+   "name": "Maura an der Mauerstraße",
+   "hint": "in einem stillen Hinterhof zwischen kleinen Museen über die Zeit der Mauer",
+   "lat": 52.508941,
+   "lon": 13.387814,
+   "x": -589.75,
+   "z": 1508.77,
+   "paint": 5,
+   "area": {
+    "x": -545.95,
+    "z": 1489.27,
+    "lat": 52.509116,
+    "lon": 13.388459,
+    "radius": 80.0
+   }
+  },
+  {
+   "id": "mitte_all.pitch.1",
+   "kind": "pitch",
+   "name": "Bolzplatz Stallschreiberstraße",
+   "lat": 52.506481,
+   "lon": 13.404122,
+   "x": 517.54,
+   "z": 1782.52,
+   "heading": 2.74191,
+   "length": 94.3,
+   "width": 62.3,
+   "lines": false,
+   "corners": [
+    [
+     527.88,
+     1726.97
+    ],
+    [
+     564.58,
+     1813.83
+    ],
+    [
+     507.19,
+     1838.08
+    ],
+    [
+     470.49,
+     1751.21
+    ]
+   ]
+  },
+  {
+   "id": "mitte_all.pitch.1.goal.a",
+   "kind": "goal",
+   "pitch": "mitte_all.pitch.1",
+   "lat": 52.506091,
+   "lon": 13.404392,
+   "x": 535.88,
+   "z": 1825.95,
+   "heading": 2.74191,
+   "width": 8.5,
+   "height": 2.8,
+   "depth": 2.2
+  },
+  {
+   "id": "mitte_all.pitch.1.goal.b",
+   "kind": "goal",
+   "pitch": "mitte_all.pitch.1",
+   "lat": 52.506871,
+   "lon": 13.403852,
+   "x": 499.19,
+   "z": 1739.09,
+   "heading": -0.39968,
+   "width": 8.5,
+   "height": 2.8,
+   "depth": 2.2
+  },
+  {
+   "id": "mitte_all.pitch.1.ball",
+   "kind": "ball",
+   "pitch": "mitte_all.pitch.1",
+   "lat": 52.506481,
+   "lon": 13.404122,
+   "x": 517.54,
+   "z": 1782.52
+  },
+  {
+   "id": "mitte_all.pitch.2",
+   "kind": "pitch",
+   "name": "Bolzplatz an der Kleinen Hamburger Straße",
+   "lat": 52.527558,
+   "lon": 13.395815,
+   "x": -46.49,
+   "z": -562.84,
+   "heading": 0.66846,
+   "length": 89.9,
+   "width": 59.7,
+   "lines": false,
+   "corners": [
+    [
+     -97.77,
+     -546.07
+    ],
+    [
+     -42.06,
+     -616.62
+    ],
+    [
+     4.8,
+     -579.62
+    ],
+    [
+     -50.92,
+     -509.06
+    ]
+   ]
+  },
+  {
+   "id": "mitte_all.pitch.2.goal.a",
+   "kind": "goal",
+   "pitch": "mitte_all.pitch.2",
+   "lat": 52.527875,
+   "lon": 13.396225,
+   "x": -18.63,
+   "z": -598.12,
+   "heading": 0.66846,
+   "width": 8.5,
+   "height": 2.8,
+   "depth": 2.2
+  },
+  {
+   "id": "mitte_all.pitch.2.goal.b",
+   "kind": "goal",
+   "pitch": "mitte_all.pitch.2",
+   "lat": 52.527241,
+   "lon": 13.395405,
+   "x": -74.35,
+   "z": -527.57,
+   "heading": -2.47313,
+   "width": 8.5,
+   "height": 2.8,
+   "depth": 2.2
+  },
+  {
+   "id": "mitte_all.pitch.2.ball",
+   "kind": "ball",
+   "pitch": "mitte_all.pitch.2",
+   "lat": 52.527558,
+   "lon": 13.395815,
+   "x": -46.49,
+   "z": -562.84
+  },
+  {
+   "id": "mitte_all.pitch.3",
+   "kind": "pitch",
+   "name": "Bolzplatz an der Holzmarktstraße",
+   "lat": 52.51534,
+   "lon": 13.42184,
+   "x": 1720.25,
+   "z": 796.44,
+   "heading": 2.07171,
+   "length": 60.3,
+   "width": 39.9,
+   "lines": false,
+   "corners": [
+    [
+     1703.38,
+     764.46
+    ],
+    [
+     1756.27,
+     793.42
+    ],
+    [
+     1737.11,
+     828.42
+    ],
+    [
+     1684.22,
+     799.46
+    ]
+   ]
+  },
+  {
+   "id": "mitte_all.pitch.3.goal.a",
+   "kind": "goal",
+   "pitch": "mitte_all.pitch.3",
+   "lat": 52.51521,
+   "lon": 13.422229,
+   "x": 1746.69,
+   "z": 810.92,
+   "heading": 2.07171,
+   "width": 8.5,
+   "height": 2.8,
+   "depth": 2.2
+  },
+  {
+   "id": "mitte_all.pitch.3.goal.b",
+   "kind": "goal",
+   "pitch": "mitte_all.pitch.3",
+   "lat": 52.51547,
+   "lon": 13.421451,
+   "x": 1693.8,
+   "z": 781.96,
+   "heading": -1.06989,
+   "width": 8.5,
+   "height": 2.8,
+   "depth": 2.2
+  },
+  {
+   "id": "mitte_all.pitch.3.ball",
+   "kind": "ball",
+   "pitch": "mitte_all.pitch.3",
+   "lat": 52.51534,
+   "lon": 13.42184,
+   "x": 1720.25,
+   "z": 796.44
+  },
+  {
+   "id": "mitte_all.pitch.4",
+   "kind": "pitch",
+   "name": "Wiese vor dem Reichstag",
+   "lat": 52.5186,
+   "lon": 13.3722,
+   "x": -1649.52,
+   "z": 433.7,
+   "heading": 1.5708,
+   "length": 100.0,
+   "width": 60.0,
+   "lines": true,
+   "corners": [
+    [
+     -1699.52,
+     403.7
+    ],
+    [
+     -1599.52,
+     403.7
+    ],
+    [
+     -1599.52,
+     463.7
+    ],
+    [
+     -1699.52,
+     463.7
+    ]
+   ]
+  },
+  {
+   "id": "mitte_all.pitch.4.goal.a",
+   "kind": "goal",
+   "pitch": "mitte_all.pitch.4",
+   "lat": 52.5186,
+   "lon": 13.372937,
+   "x": -1599.52,
+   "z": 433.7,
+   "heading": 1.5708,
+   "width": 8.5,
+   "height": 2.8,
+   "depth": 2.2
+  },
+  {
+   "id": "mitte_all.pitch.4.goal.b",
+   "kind": "goal",
+   "pitch": "mitte_all.pitch.4",
+   "lat": 52.5186,
+   "lon": 13.371463,
+   "x": -1699.52,
+   "z": 433.7,
+   "heading": -1.5708,
+   "width": 8.5,
+   "height": 2.8,
+   "depth": 2.2
+  },
+  {
+   "id": "mitte_all.pitch.4.ball",
+   "kind": "ball",
+   "pitch": "mitte_all.pitch.4",
+   "lat": 52.5186,
+   "lon": 13.3722,
+   "x": -1649.52,
+   "z": 433.7
+  }
+ ]
+}

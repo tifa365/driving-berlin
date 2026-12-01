@@ -1,0 +1,73 @@
+{
+ "level": "mitte_all",
+ "frame": "level x = east, z = -north (metres); heading clockwise from north (rad), forward = (sin h, -cos h)",
+ "note": "built by build_eggs.py (DOORWAYS, FOUNTAINS, HINTS, PHOTO_GROUPS, WATCHERS); js/doorway.js: cartoon figures, garden fountain, hint frames; no colliders",
+ "items": [
+  {
+   "id": "mitte_all.doorway.1",
+   "kind": "doorway",
+   "name": "Hauseingang am Garten Albrechtstraße 14",
+   "lat": 52.521493,
+   "lon": 13.385526,
+   "x": -744.88,
+   "z": 111.98,
+   "heading": -1.9991,
+   "height": 2.4,
+   "door": {
+    "width": 1.4,
+    "height": 2.6,
+    "back": 0.33
+   }
+  },
+  {
+   "id": "mitte_all.fountain.1",
+   "kind": "fountain",
+   "name": "Gartenbrunnen Albrechtstraße 14",
+   "lat": 52.521456,
+   "lon": 13.385375,
+   "x": -755.156,
+   "z": 116.149,
+   "radius": 1.5,
+   "height": 0.5
+  },
+  {
+   "id": "mitte_all.hint.1",
+   "kind": "hint-frame",
+   "name": "Durchfahrt Mauerstraße",
+   "lat": 52.509163,
+   "lon": 13.388269,
+   "x": -558.86,
+   "z": 1484.09,
+   "heading": 1.0079,
+   "width": 3.5,
+   "height": 3.6,
+   "bear": "mitte_all.bear.19"
+  },
+  {
+   "id": "mitte_all.watcher.1",
+   "kind": "watcher",
+   "name": "Fenster in der Brandwand",
+   "lat": 52.508069,
+   "lon": 13.389813,
+   "x": -454.01,
+   "z": 1605.79,
+   "yAbs": 52.07,
+   "heading": 2.3198,
+   "width": 2.2,
+   "height": 2.4,
+   "out": 0.7
+  },
+  {
+   "id": "mitte_all.photo.1",
+   "kind": "photo-group",
+   "name": "Fotos am Wachhaus",
+   "lat": 52.507472,
+   "lon": 13.390378,
+   "x": -415.65,
+   "z": 1672.2,
+   "heading": 0.0,
+   "width": 2.8,
+   "height": 2.4
+  }
+ ]
+}

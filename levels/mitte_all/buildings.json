@@ -1,0 +1,14 @@
+{
+ "file": "buildings.bin",
+ "cell": 1.0,
+ "nx": 4412,
+ "nz": 4118,
+ "x0": -2206.8821572896427,
+ "n0": -2058.129295570406,
+ "buffer": 2.0,
+ "count": 14086,
+ "dropped_over": 429,
+ "cut_over": 1871,
+ "source": "OpenStreetMap building=* (osmium, local extract)",
+ "note": "packed bits (numpy packbits, bit 7 = first column), row stride ceil(nx/8); row j = north n0 + (j+.5)*cell, column i = east x0 + (i+.5)*cell; 1 = building + buffer"
+}

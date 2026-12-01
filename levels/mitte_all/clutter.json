@@ -1,0 +1,77 @@
+{
+ "file": "clutter.bin",
+ "cell": 64.0,
+ "x0": -2240.0,
+ "z0": -2112.0,
+ "nx": 70,
+ "nz": 66,
+ "sections": {
+  "cells": {
+   "offset": 0,
+   "count": 4620,
+   "stride": 4
+  },
+  "trees": {
+   "offset": 73920,
+   "count": 26905,
+   "stride": 4
+  },
+  "obst": {
+   "offset": 504400,
+   "count": 16198,
+   "stride": 4
+  },
+  "pts": {
+   "offset": 763568,
+   "count": 162393,
+   "stride": 2
+  },
+  "ev": {
+   "offset": 2062712,
+   "count": 16198,
+   "stride": 2
+  }
+ },
+ "note": "clutter.bin little-endian sections (byte offsets in `sections`): cells uint32 [treeStart, treeCount, obstStart, obstCount] per cell, row-major (row = z, cell (i, j) covers x0 + i*cell .. +cell, z0 + j*cell .. +cell; x0, z0 multiples of cell, so cell (i, j) is the absolute cell floor(x / cell) - x0 / cell as in js/walls.js); trees float32 [x, z, r, vis] sorted by cell (trunk radius m, visible height above the road model m); obst float32 [ptStart, ptCount, h, a] sorted by cell (h = height above the street p90 m, a = area m2); pts float32 [x, z] closed outlines (first == last); ev float32 [side, kept] per obst row (car-height test: side-face m2 in the 0.3-2 m band per m of outline, share of the scanned object kept; NaN = built before the test, js/clutter.js then falls back to its size guess). An object or trunk sits in the cell of its outline centre / position; outlines may reach ~40 m into the neighbour cells.",
+ "trees": 26905,
+ "obstacles": 16198,
+ "coverage": {
+  "chunks": 81,
+  "of": 81,
+  "km2": 18.16,
+  "chunk": 500.0,
+  "complete": true,
+  "seeded_from_previous_bin": 0
+ },
+ "carHeight": {
+  "checked": 16198,
+  "unchecked": 0,
+  "band": [
+   0.3,
+   2.0
+  ],
+  "side": 0.5,
+  "reach": 1.0,
+  "dropped": 793,
+  "cut": 3542
+ },
+ "rules": "obstacles: mesh top surface (L1 leaves) > 0.5 m above a local street ground (build_level.obstacle_layer), on the road surface (wfs) only > 2 m, nothing under 2.3 m on drivable OSM centre lines, outside OSM buildings (+2.0 m), bridges, the viaduct and the kept-free places; only where the mesh is at car height (0.3-2 m: the top itself or side faces within 1 m; crowns, lamps, signs over the street do not block); trunks: Baumkataster where the mesh shows a crown (>= 3 m); lanes (owner 2026-11-21: on the road itself the car drives): inside the lane corridors of every drivable OSM road (audit_roads.py, + 0.3 m) an outline is cut at the corridor edge, except barriers >= 50 m2, >= 2.3 m, >= 8 m long (sites, hoardings, container rows); trunks reaching into a corridor are dropped",
+ "stats": {
+  "objects_before_roads": 30797,
+  "objects_after_roads": 20109,
+  "centre_line_drops": 168,
+  "centre_line_kept_tall": 360,
+  "trunk_centre_line_drops": 23
+ },
+ "attribution": "3D mesh: Berlin Partner fuer Wirtschaft und Technologie GmbH; trees: Baumkataster Berlin (dl-de/zero-2.0); Strassenbefahrung 2014: Geoportal Berlin, dl-de/zero-2.0; OpenStreetMap contributors (ODbL)",
+ "lanes": {
+  "road_km": 363.8,
+  "kept": 13978,
+  "barriers": 163,
+  "cut": 1947,
+  "dropped": 614,
+  "trunks_dropped": 666,
+  "cut_m2": 9254,
+  "dropped_m2": 6738
+ }
+}
